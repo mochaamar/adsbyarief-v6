@@ -29,7 +29,8 @@ export default function CTASection() {
         <h2 className="text-section-heading text-white mb-5">
           Ciptakan{' '}
           <span className="text-accent">Pertumbuhan Brand</span>
-          {' '}Dari Sekarang!
+          <br />
+          Dari Sekarang!
         </h2>
 
         <p className="text-base md:text-lg text-white/60 leading-relaxed max-w-2xl mx-auto mb-10">
