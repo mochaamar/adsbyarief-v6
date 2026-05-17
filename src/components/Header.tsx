@@ -1,6 +1,6 @@
 'use client';
 import React, { useState, useEffect } from 'react';
-import AppLogo from '@/components/ui/AppLogo';
+import Image from 'next/image';
 
 const WA_LINK = 'https://wa.me/6285602298057';
 
@@ -40,13 +40,22 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between">
         {/* Logo */}
         <div className="flex items-center gap-2">
-          <AppLogo
-            size={32}
+          <div
+            className="flex items-center gap-2 cursor-pointer hover:opacity-80 transition-opacity"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          />
-          <span className="font-display font-800 text-base tracking-tight text-foreground hidden sm:block">
-            Ads by Arief
-          </span>
+          >
+            <Image
+              src="/assets/images/Gemini_Generated_Image_f3ybd8f3ybd8f3yb-1778954129934.png"
+              alt="Ads by Arief logo"
+              width={32}
+              height={32}
+              className="flex-shrink-0 object-contain"
+              priority
+            />
+            <span className="font-display font-800 text-base tracking-tight text-foreground hidden sm:block">
+              Ads by Arief
+            </span>
+          </div>
         </div>
 
         {/* Desktop Nav */}

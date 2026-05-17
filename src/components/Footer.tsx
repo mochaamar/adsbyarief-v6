@@ -1,5 +1,5 @@
 import React from 'react';
-import AppLogo from '@/components/ui/AppLogo';
+import Image from 'next/image';
 
 const WA_LINK = 'https://wa.me/6285602298057';
 
@@ -10,7 +10,13 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           {/* Left: Brand */}
           <div className="flex items-center gap-3">
-            <AppLogo size={36} />
+            <Image
+              src="/assets/images/Gemini_Generated_Image_f3ybd8f3ybd8f3yb-1778954129934.png"
+              alt="Ads by Arief logo"
+              width={36}
+              height={36}
+              className="flex-shrink-0 object-contain"
+            />
             <div>
               <span className="block font-display font-800 text-base tracking-tight text-foreground">
                 Ads by Arief
